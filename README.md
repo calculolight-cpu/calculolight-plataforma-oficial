@@ -1,2 +1,1 @@
-# calculolight-plataforma-oficial
-Plataforma oficial do Cálculo Light - sistema SaaS para cálculo, orçamento e produção de esquadrias de alumínio.
+# Cálculo Light — versão completa com login real no app
